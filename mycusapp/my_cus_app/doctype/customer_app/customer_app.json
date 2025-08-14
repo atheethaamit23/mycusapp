@@ -1,0 +1,88 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "autoname": "field:customer_name",
+  "creation": "2025-08-14 13:23:06.145011",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "section_break_mg0g",
+    "customer_name",
+    "email",
+    "phone",
+    "address"
+  ],
+  "fields": [
+    {
+      "fieldname": "section_break_mg0g",
+      "fieldtype": "Section Break",
+      "label": "Customer Info"
+    },
+    {
+      "fieldname": "customer_name",
+      "label": "Customer Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "email",
+      "label": "Email",
+      "fieldtype": "Data",
+      "options": "Email",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "phone",
+      "label": "Phone",
+      "fieldtype": "Data",
+      "options": "Phone",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "address",
+      "label": "Address",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "hide_heading": 0,
+  "istable": 0,
+  "editable_grid": 1,
+  "max_attachments": 0,
+  "track_changes": 0,
+  "track_views": 0,
+  "track_seen": 0,
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2025-08-14 13:23:06.145011",
+  "modified_by": "Administrator",
+  "module": "My Cus App",
+  "name": "Customer-APP",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "allow_import": 1,
+  "allow_bulk_edit": 1,
+  "beta": 0,
+  "custom": 1
+}
+

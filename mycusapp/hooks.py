@@ -25,12 +25,12 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/mycusapp/css/mycusapp.css"
-# app_include_js = "/assets/mycusapp/js/mycusapp.js"
+app_include_css = "/assets/mycusapp/css/mycusapp.css"
+app_include_js = "/assets/mycusapp/js/mycusapp.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/mycusapp/css/mycusapp.css"
-# web_include_js = "/assets/mycusapp/js/mycusapp.js"
+web_include_css = "/assets/mycusapp/css/mycusapp.css"
+web_include_js = "/assets/mycusapp/js/mycusapp.js"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "mycusapp/public/scss/website"
@@ -241,4 +241,9 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
+doc_events = {
+    "Invoice Sale": {
+        "before_save": "my_cus_app.invoice_sale.calculate_totals"
+    }
+}
 
